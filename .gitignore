@@ -1,0 +1,17 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+.idea/
+*.iml
+*.iws
+.project
+.classpath
+.settings/
+.vscode/
+expense_tracker.db
